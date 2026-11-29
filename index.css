@@ -1337,3 +1337,37 @@ body.dark-mode {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
+
+/* YUMIVERSE CREATOR SIGNATURE */
+
+.creator-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 17px 12px;
+    margin-top: 35px;
+
+    background: transparent;
+    border-top: 1px solid rgba(214, 168, 79, 0.35);
+
+    color: #777b70;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+.creator-footer img {
+    width: 17px;
+    height: 17px;
+
+    display: block;
+    filter: invert(67%) sepia(32%) saturate(650%)
+            hue-rotate(5deg) brightness(95%);
+
+    transition: transform 0.3s ease;
+}
+
+.creator-footer a:hover img {
+    transform: scale(1.15);
+}
