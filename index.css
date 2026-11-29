@@ -1,0 +1,1300 @@
+/* =========================================
+   YUMIVERSE - LANDING PAGE
+   Theme: Premium Food & Recipe Website
+   ========================================= */
+
+
+/* GLOBAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  background-color: #f8f5ed;
+
+  color: #333;
+
+  line-height: 1.7;
+
+}
+
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.header {
+
+  background-color: #102f25;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 20px 8%;
+
+  border-bottom: 4px solid #d9a441;
+
+}
+
+
+.logo h1 {
+
+  font-size: 30px;
+
+  font-weight: 900;
+
+  letter-spacing: 4px;
+
+  color: #f4c65b;
+
+}
+
+.logo h1 span {
+
+  color: #fff;
+
+}
+
+.logo p {
+
+  font-size: 10px;
+
+  letter-spacing: 3px;
+
+  color: #e8e2d3;
+
+}
+
+
+.navbar {
+
+  display: flex;
+
+  gap: 35px;
+
+}
+
+
+.navbar a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+
+}
+
+
+.navbar a:hover {
+
+  color: #f4c65b;
+
+}
+
+
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+
+.hero {
+
+  min-height: 520px;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 70px 10%;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      rgba(10, 30, 22, 0.95),
+      rgba(10, 30, 22, 0.72),
+      rgba(10, 30, 22, 0.25)
+    ),
+
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600")
+
+    center/cover no-repeat;
+
+}
+
+
+.hero-content {
+
+  max-width: 650px;
+
+  color: white;
+
+}
+
+
+.hero-subtitle {
+
+  color: #f4c65b;
+
+  font-size: 13px;
+
+  letter-spacing: 4px;
+
+  font-weight: bold;
+
+  margin-bottom: 15px;
+
+}
+
+
+.hero-content h2 {
+
+  font-size: 58px;
+
+  line-height: 1.2;
+
+  font-weight: 900;
+
+  margin-bottom: 20px;
+
+}
+
+
+.hero-description {
+
+  font-size: 16px;
+
+  color: #e5e5e5;
+
+  max-width: 520px;
+
+  margin-bottom: 30px;
+
+}
+
+
+.hero-button {
+
+  display: inline-block;
+
+  background-color: #d9a441;
+
+  color: #102f25;
+
+  text-decoration: none;
+
+  padding: 13px 28px;
+
+  border-radius: 30px;
+
+  font-weight: 800;
+
+  font-size: 13px;
+
+  letter-spacing: 1px;
+
+  transition: 0.3s;
+
+}
+
+
+.hero-button:hover {
+
+  background-color: #f4c65b;
+
+  transform: translateY(-3px);
+
+}
+
+
+
+/* =========================================
+   RECIPE SECTION
+   ========================================= */
+
+.recipes-section {
+
+  padding: 85px 8%;
+
+}
+
+
+.section-heading {
+
+  text-align: center;
+
+  margin-bottom: 50px;
+
+}
+
+
+.section-subtitle {
+
+  color: #b17b2c;
+
+  font-size: 12px;
+
+  letter-spacing: 3px;
+
+  font-weight: 800;
+
+  margin-bottom: 10px;
+
+}
+
+
+.section-heading h2 {
+
+  font-size: 38px;
+
+  color: #173e30;
+
+  font-weight: 850;
+
+  margin-bottom: 10px;
+
+}
+
+
+.section-heading > p:last-child {
+
+  color: #777;
+
+  font-size: 15px;
+
+}
+
+
+
+/* =========================================
+   RECIPE GRID
+   ========================================= */
+
+.recipe-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+
+}
+
+
+
+/* =========================================
+   RECIPE CARDS
+   ========================================= */
+
+.recipe-card {
+
+  background-color: white;
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition: transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+}
+
+
+.recipe-card:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.13);
+
+}
+
+
+
+/* CARD IMAGES */
+
+.card-image {
+
+  height: 240px;
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+
+.card-image img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+
+}
+
+
+.recipe-card:hover .card-image img {
+
+  transform: scale(1.08);
+
+}
+
+
+
+/* CATEGORY BADGE */
+
+.category-badge {
+
+  position: absolute;
+
+  top: 15px;
+
+  left: 15px;
+
+  background-color: #d9a441;
+
+  color: #102f25;
+
+  padding: 6px 13px;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+
+  font-weight: 900;
+
+  letter-spacing: 1px;
+
+}
+
+
+
+/* CARD CONTENT */
+
+.card-content {
+
+  padding: 23px;
+
+}
+
+
+.card-content h3 {
+
+  font-size: 21px;
+
+  color: #173e30;
+
+  margin-bottom: 5px;
+
+  font-weight: 800;
+
+}
+
+
+.location {
+
+  font-size: 12px;
+
+  color: #b17b2c;
+
+  font-weight: 700;
+
+  margin-bottom: 15px;
+
+}
+
+
+.card-description {
+
+  font-size: 14px;
+
+  color: #666;
+
+  min-height: 95px;
+
+  margin-bottom: 20px;
+
+  line-height: 1.8;
+
+}
+
+
+
+/* CARD FOOTER */
+
+.card-footer {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  border-top: 1px solid #eee;
+
+  padding-top: 18px;
+
+}
+
+
+.card-footer span {
+
+  font-size: 12px;
+
+  color: #777;
+
+  font-weight: 600;
+
+}
+
+
+
+/* RECIPE BUTTON */
+
+.recipe-button {
+
+  display: inline-block;
+
+  background-color: #173e30;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+}
+
+
+.recipe-button:hover {
+
+  background-color: #d9a441;
+
+  color: #102f25;
+
+}
+
+
+
+/* =========================================
+   ABOUT SECTION
+   ========================================= */
+
+.about-section {
+
+  background: linear-gradient(
+    135deg,
+    #102f25,
+    #1d4937
+  );
+
+  padding: 80px 15%;
+
+  text-align: center;
+
+  color: white;
+
+}
+
+
+.about-content {
+
+  max-width: 750px;
+
+  margin: auto;
+
+}
+
+
+.about-section h2 {
+
+  font-size: 36px;
+
+  margin-bottom: 20px;
+
+  color: #f4c65b;
+
+}
+
+
+.about-section .section-subtitle {
+
+  color: #d9a441;
+
+}
+
+
+.about-section p {
+
+  font-size: 15px;
+
+  color: #e8e2d3;
+
+  margin-bottom: 15px;
+
+}
+
+
+.about-section .about-highlight {
+
+  color: #f4c65b;
+
+  font-size: 20px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+
+  margin-top: 25px;
+
+}
+
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+
+  background-color: #0b241c;
+
+  color: #e8e2d3;
+
+  text-align: center;
+
+  padding: 40px 20px;
+
+  border-top: 4px solid #d9a441;
+
+}
+
+
+.footer h2 {
+
+  font-size: 30px;
+
+  color: #f4c65b;
+
+  letter-spacing: 4px;
+
+  font-weight: 900;
+
+}
+
+
+.footer h2 span {
+
+  color: white;
+
+}
+
+
+.footer p {
+
+  font-size: 13px;
+
+  margin-top: 5px;
+
+}
+
+
+.footer-divider {
+
+  width: 80px;
+
+  height: 2px;
+
+  background-color: #d9a441;
+
+  margin: 20px auto;
+
+}
+
+
+.footer .copyright {
+
+  color: #aaa;
+
+  font-size: 12px;
+
+}
+
+
+.back-to-top {
+
+  display: inline-block;
+
+  color: #f4c65b;
+
+  text-decoration: none;
+
+  border: 1px solid #d9a441;
+
+  padding: 8px 20px;
+
+  border-radius: 25px;
+
+  margin-top: 20px;
+
+  font-size: 13px;
+
+  transition: 0.3s;
+
+}
+
+
+.back-to-top:hover {
+
+  background-color: #d9a441;
+
+  color: #102f25;
+
+}
+
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+  .recipe-grid {
+
+    grid-template-columns: repeat(2, 1fr);
+
+  }
+
+  .recipe-card:last-child {
+
+    grid-column: 1 / -1;
+
+    max-width: 500px;
+
+    width: 100%;
+
+    justify-self: center;
+
+  }
+
+}
+
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media screen and (max-width: 650px) {
+
+  .header {
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+
+  }
+
+
+  .logo h1 {
+
+    font-size: 27px;
+
+  }
+
+
+  .navbar {
+
+    gap: 22px;
+
+  }
+
+
+  .navbar a {
+
+    font-size: 13px;
+
+  }
+
+
+  .hero {
+
+    min-height: 450px;
+
+    padding: 55px 25px;
+
+    background-position: center;
+
+  }
+
+
+  .hero-content h2 {
+
+    font-size: 40px;
+
+  }
+
+
+  .hero-description {
+
+    font-size: 14px;
+
+  }
+
+
+  .recipes-section {
+
+    padding: 60px 20px;
+
+  }
+
+
+  .section-heading h2 {
+
+    font-size: 29px;
+
+  }
+
+
+  .recipe-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+
+  }
+
+
+  .recipe-card:last-child {
+
+    grid-column: auto;
+
+    max-width: none;
+
+  }
+
+
+  .card-image {
+
+    height: 230px;
+
+  }
+
+
+  .card-description {
+
+    min-height: auto;
+
+  }
+
+
+  .about-section {
+
+    padding: 65px 25px;
+
+  }
+
+
+  .about-section h2 {
+
+    font-size: 29px;
+
+  }
+
+}
+
+/* =========================================
+   YUMIVERSE - JAVASCRIPT FEATURE STYLES
+   ========================================= */
+
+
+/* SEARCH BAR */
+
+.recipe-controls {
+
+  text-align: center;
+
+  margin-bottom: 45px;
+
+}
+
+
+#searchInput {
+
+  width: 100%;
+
+  max-width: 550px;
+
+  padding: 16px 22px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 30px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  background: white;
+
+  color: #333;
+
+  box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+
+  transition: 0.3s;
+
+}
+
+
+#searchInput:focus {
+
+  border-color: #d9a441;
+
+  box-shadow: 0 5px 20px rgba(217,164,65,0.2);
+
+}
+
+
+
+/* CATEGORY FILTER BUTTONS */
+
+.filter-buttons {
+
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 25px;
+
+}
+
+
+.filter-btn {
+
+  padding: 10px 20px;
+
+  border: 1px solid #d9a441;
+
+  border-radius: 25px;
+
+  background: transparent;
+
+  color: #173e30;
+
+  cursor: pointer;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+}
+
+
+.filter-btn:hover,
+.filter-btn.active {
+
+  background: #173e30;
+
+  color: white;
+
+  border-color: #173e30;
+
+}
+
+
+
+/* FAVOURITE BUTTON */
+
+.card-image {
+
+  position: relative;
+
+}
+
+
+.favorite-btn {
+
+  position: absolute;
+
+  top: 15px;
+
+  right: 15px;
+
+  width: 40px;
+
+  height: 40px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: white;
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+
+  transition: 0.3s;
+
+}
+
+
+.favorite-btn:hover {
+
+  transform: scale(1.15);
+
+}
+
+
+
+/* NO RESULTS MESSAGE */
+
+.no-results {
+
+  text-align: center;
+
+  padding: 35px;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  color: #777;
+
+}
+
+
+
+/* DARK MODE BUTTON */
+
+.theme-toggle {
+
+  border: 1px solid #d9a441;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 19px;
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+
+.theme-toggle:hover {
+
+  background: #d9a441;
+
+}
+
+
+
+/* DARK MODE */
+
+body.dark-mode {
+
+  background-color: #121a17;
+
+  color: #eee;
+
+}
+
+
+.dark-mode .recipes-section {
+
+  background-color: #121a17;
+
+}
+
+
+.dark-mode .section-heading h2 {
+
+  color: #f4c65b;
+
+}
+
+
+.dark-mode .section-heading > p:last-child {
+
+  color: #bbb;
+
+}
+
+
+.dark-mode .recipe-card {
+
+  background-color: #1d2923;
+
+}
+
+
+.dark-mode .card-content h3 {
+
+  color: #f4c65b;
+
+}
+
+
+.dark-mode .card-description {
+
+  color: #ccc;
+
+}
+
+
+.dark-mode .location {
+
+  color: #e7bd68;
+
+}
+
+
+.dark-mode .card-footer {
+
+  border-color: #39463e;
+
+}
+
+
+.dark-mode .card-footer span {
+
+  color: #ccc;
+
+}
+
+
+.dark-mode .filter-btn {
+
+  color: #f4c65b;
+
+}
+
+
+.dark-mode .filter-btn:hover,
+.dark-mode .filter-btn.active {
+
+  background-color: #d9a441;
+
+  color: #102f25;
+
+}
+
+
+.dark-mode #searchInput {
+
+  background-color: #1d2923;
+
+  color: white;
+
+  border-color: #526256;
+
+}
+
+
+.dark-mode #searchInput::placeholder {
+
+  color: #aaa;
+
+}
+
+
+.dark-mode .no-results {
+
+  color: #ddd;
+
+}
+
+
+.dark-mode .about-section {
+
+  background: #0b241c;
+
+}
+
+
+
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+
+  opacity: 0;
+
+  transform: translateY(35px);
+
+  transition: opacity 0.7s ease,
+        transform 0.7s ease;
+
+}
+
+
+.reveal.show {
+
+  opacity: 1;
+
+  transform: translateY(0);
+
+}
+
+
+
+/* BACK TO TOP BUTTON */
+
+.top-button {
+
+  position: fixed;
+
+  bottom: 30px;
+
+  right: 30px;
+
+  width: 48px;
+
+  height: 48px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #d9a441;
+
+  color: #102f25;
+
+  font-size: 25px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transform: translateY(15px);
+
+  transition: 0.3s;
+
+  z-index: 999;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+.top-button.visible {
+
+  opacity: 1;
+
+  visibility: visible;
+
+  transform: translateY(0);
+
+}
+
+
+.top-button:hover {
+
+  background: #173e30;
+
+  color: white;
+
+}
+
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 650px) {
+
+  .filter-buttons {
+
+    gap: 9px;
+
+  }
+
+
+  .filter-btn {
+
+    padding: 9px 15px;
+
+    font-size: 12px;
+
+  }
+
+
+  #searchInput {
+
+    font-size: 13px;
+
+    padding: 14px 18px;
+
+  }
+
+
+  .top-button {
+
+    right: 18px;
+
+    bottom: 20px;
+
+  }
+
+}

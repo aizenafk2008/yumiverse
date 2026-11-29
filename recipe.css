@@ -1,0 +1,467 @@
+/* =========================================
+   YUMIVERSE - RECIPE WEBSITE STYLESHEET
+   Theme: Premium Food Blog
+   ========================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8f5ed;
+  color: #333;
+  line-height: 1.8;
+}
+
+
+/* 2. WEBSITE HEADER */
+
+.site-header {
+  background: linear-gradient(135deg, #102f25, #1d4937);
+  color: #fff;
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 5px solid #d9a441;
+}
+
+.brand-name {
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  color: #f4c65b;
+  margin-bottom: 2px;
+}
+
+.tagline {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #e8e2d3;
+  font-style: italic;
+}
+
+
+/* 3. MAIN RECIPE CONTAINER */
+
+.recipe-container {
+  max-width: 950px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.recipe {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+
+/* 4. MAIN RECIPE HEADING */
+
+.recipe h1 {
+  font-size: 34px;
+  color: #173e30;
+  text-align: center;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  font-weight: 800;
+}
+
+
+/* 5. RECIPE IMAGE */
+
+.recipe figure {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.recipe figure img {
+  width: 100%;
+  max-width: 650px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.35s ease;
+}
+
+.recipe figure img:hover {
+  transform: scale(1.015);
+}
+
+.recipe figcaption {
+  color: #777;
+  font-size: 13px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+
+/* 6. RECIPE INTRODUCTION */
+
+.recipe-intro {
+  margin: 25px 0;
+}
+
+.recipe-intro > p {
+  font-size: 16px;
+  color: #555;
+  text-align: justify;
+  margin-bottom: 22px;
+}
+
+.recipe-details {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #f0f5ef;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #d9a441;
+}
+
+.recipe-details p {
+  font-size: 14px;
+  color: #315442;
+}
+
+.recipe-details strong {
+  color: #173e30;
+}
+
+
+/* 7. SECTION HEADINGS */
+
+.recipe section {
+  margin-top: 38px;
+}
+
+.recipe section h2 {
+  color: #173e30;
+  font-size: 24px;
+  border-bottom: 2px solid #e8d5a5;
+  padding-bottom: 10px;
+  margin-bottom: 22px;
+  font-weight: 750;
+}
+
+.recipe section h3 {
+  color: #a66b22;
+  font-size: 19px;
+  margin: 24px 0 12px;
+}
+
+
+/* 8. INGREDIENTS SECTION */
+
+.ingredients {
+  background-color: #fffcf5;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #eee7d8;
+}
+
+.ingredients ul {
+  list-style: none;
+  padding-left: 5px;
+}
+
+.ingredients li {
+  padding: 8px 10px;
+  border-bottom: 1px dashed #e5dfd2;
+  color: #444;
+  transition: background 0.2s ease;
+}
+
+.ingredients li::before {
+  content: "✦";
+  color: #c18b35;
+  margin-right: 12px;
+  font-size: 13px;
+}
+
+.ingredients li:hover {
+  background-color: #f5f0e4;
+}
+
+
+/* 9. COOKING INSTRUCTIONS */
+
+.step {
+  background-color: #f8faf6;
+  padding: 22px 25px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  border-left: 4px solid #d5a13e;
+  transition: transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.step:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.step h3 {
+  margin-top: 0 !important;
+  color: #1d4937;
+}
+
+.step ol,
+.step ul {
+  padding-left: 25px;
+  margin: 12px 0;
+}
+
+.step li {
+  padding: 5px 0;
+  color: #444;
+}
+
+.step li::marker {
+  color: #b47b28;
+  font-weight: bold;
+}
+
+.step p {
+  color: #555;
+}
+
+
+/* 10. RESTAURANT STYLE TIPS */
+
+.tips {
+  background-color: #fff9ed;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #f0e4c8;
+}
+
+.tips ul {
+  padding-left: 25px;
+}
+
+.tips li {
+  padding: 8px 0;
+  color: #555;
+}
+
+.tips li::marker {
+  color: #c28c35;
+}
+
+.tips strong {
+  color: #274d38;
+}
+
+
+/* 11. SERVING SUGGESTIONS */
+
+.serving {
+  background-color: #f1f6f0;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.serving p {
+  margin-bottom: 12px;
+}
+
+.serving ol {
+  padding-left: 25px;
+}
+
+.serving li {
+  padding: 8px 0;
+  color: #444;
+}
+
+.serving li::marker {
+  color: #b17b2c;
+  font-weight: bold;
+}
+
+.serving strong {
+  color: #204b36;
+}
+
+
+/* 12. CHEF'S SPECIAL TIP */
+
+.chef-tip {
+  background: linear-gradient(135deg, #173e30, #285a40);
+  padding: 28px;
+  border-radius: 14px;
+  color: #fff;
+  margin-top: 40px;
+}
+
+.recipe .chef-tip h2 {
+  color: #f5c65e;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.chef-tip p {
+  color: #f4f0e6;
+  font-size: 16px;
+  font-style: italic;
+}
+
+
+/* 13. WEBSITE FOOTER */
+
+.site-footer {
+  background-color: #102f25;
+  color: #e8e2d3;
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 60px;
+  border-top: 5px solid #d9a441;
+}
+
+.site-footer h2 {
+  color: #f4c65b;
+  font-size: 27px;
+  letter-spacing: 4px;
+  margin-bottom: 5px;
+}
+
+.site-footer p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.site-footer a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #f4c65b;
+  text-decoration: none;
+  border: 1px solid #d9a441;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.site-footer a:hover {
+  background-color: #d9a441;
+  color: #102f25;
+}
+
+
+/* 14. RESPONSIVE DESIGN - TABLETS */
+
+@media screen and (max-width: 768px) {
+
+  .recipe-container {
+    margin: 25px auto;
+  }
+
+  .recipe {
+    padding: 25px;
+  }
+
+  .recipe h1 {
+    font-size: 27px;
+  }
+
+  .recipe figure img {
+    height: 300px;
+  }
+
+  .recipe section h2 {
+    font-size: 21px;
+  }
+
+  .recipe-details {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+
+/* 15. RESPONSIVE DESIGN - MOBILE PHONES */
+
+@media screen and (max-width: 480px) {
+
+  .site-header {
+    padding: 25px 15px;
+  }
+
+  .brand-name {
+    font-size: 30px;
+  }
+
+  .tagline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .recipe-container {
+    padding: 0 12px;
+    margin: 20px auto;
+  }
+
+  .recipe {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .recipe h1 {
+    font-size: 23px;
+  }
+
+  .recipe figure img {
+    height: 230px;
+  }
+
+  .recipe-intro > p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .recipe section h2 {
+    font-size: 19px;
+  }
+
+  .recipe section h3 {
+    font-size: 17px;
+  }
+
+  .ingredients,
+  .tips,
+  .serving {
+    padding: 18px;
+  }
+
+  .step {
+    padding: 18px;
+  }
+
+  .step li,
+  .ingredients li,
+  .tips li,
+  .serving li {
+    font-size: 14px;
+  }
+
+  .chef-tip {
+    padding: 20px;
+  }
+
+  .chef-tip p {
+    font-size: 14px;
+  }
+
+  .site-footer {
+    padding: 28px 15px;
+  }
+
+}
